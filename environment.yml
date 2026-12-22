@@ -1,0 +1,14 @@
+name: scanpy
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - scanpy[leiden]
+      - pydeseq2
+      - harmonypy
+      - statsmodels
+      - seaborn
+      - scikit-learn
+      - ipykernel
