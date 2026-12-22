@@ -1,4 +1,4 @@
-# Spleen immune ageing: single-cell reanalysis of Tabula Muris Senis
+# Spleen ageing: single-cell analys of Tabula Muris Senis regarding cell type changes during ageing
 
 This project takes spleen single cell data from the Tabula Muris Senis single cell transcriptomic atlas (an atlas spanning Mus musculus lifespan (1-30 months)), and investigates how ageing affects cell type subsets.
 
